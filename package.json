@@ -1,0 +1,12 @@
+{
+  "name": "hw4-nodejs-app",
+  "version": "1.0.0",
+  "description": "Node.js app for Jenkins and GitHub integration",
+  "main": "app.js",
+  "scripts": {
+    "test": "node app.js",
+    "build": "mkdir -p dist && cp app.js dist/"
+  },
+  "author": "",
+  "license": "ISC"
+}
